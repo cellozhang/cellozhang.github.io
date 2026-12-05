@@ -5,7 +5,7 @@ title: "About"
 
 <style>
   body {
-    font-size: 15px; 
+    font-size: 16px; 
     line-height: 1.6; 
   }
   h2 {
