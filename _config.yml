@@ -58,9 +58,9 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "First Lastname"
+  name   : "Cello Zhang"
   avatar : "/assets/images/avatar.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  bio    : "AIGC Product Manager & HCI Researcher. I investigate human-tool dynamics in audiovisual creation to empower creator agency."
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
