@@ -1,7 +1,17 @@
+
 ---
 permalink: /about/
 title: "About"
 ---
+
+<style>
+  body {
+    font-size: 14px; 
+    line-height: 1.6; 
+  }
+</style>
+
+
 ## Min (Cello) Zhang
 
 **AIGC Product Manager @Tencent | Researcher**
