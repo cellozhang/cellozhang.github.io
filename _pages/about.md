@@ -4,7 +4,7 @@ title: "About"
 ---
 ## Min (Cello) Zhang
 
-**AIGC Product Manager @Tencent | AI & Media Researcher**
+**AIGC Product Manager @Tencent | Researcher**
 
 I build multi-agent systems and creative tools that redefine how humans and machines co-create.
 
