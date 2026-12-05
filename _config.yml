@@ -58,7 +58,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Cello Zhang"
+  name   : "Min(Cello) Zhang"
   avatar : "/assets/images/avatar.jpg"
   bio    : "AIGC Product Designer & HCI Researcher. I investigate human-tool dynamics in audiovisual creation to empower creator agency."
   links:
